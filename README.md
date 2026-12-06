@@ -1,7 +1,7 @@
 <!-- Profile README | Abderrahim Ben Moha -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:087E8B&height=210&section=header&text=Abderrahim%20Ben%20Moha&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20Engineering%20Student%20%7C%20Data%20%26%20AI&descAlignY=58&descSize=16" alt="Abderrahim Ben Moha — Data & AI" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:087E8B&height=210&section=header&text=Abderrahim%20Ben%20Moha&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20Engineering%20Student%20%7C%20Data%20%26amp%3B%20AI&descAlignY=58&descSize=16" alt="Abderrahim Ben Moha — Data & AI" />
 </p>
 
 <p align="center">
@@ -126,9 +126,10 @@ I'm a final-year **Computer Science Engineering student at Polytech Lyon**, focu
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
-**Tools & DevOps**
+**Cloud & DevOps**
 
 <p>
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -136,6 +137,12 @@ I'm a final-year **Computer Science Engineering student at Polytech Lyon**, focu
 </p>
 
 ---
+
+<p align="center">
+  <strong>Always learning. Building with data. Exploring what's possible with AI.</strong>
+  <br />
+  <sub>Thanks for visiting my profile!</sub>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B65,100:087E8B&height=95&section=footer" alt="" />
