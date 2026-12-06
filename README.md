@@ -42,7 +42,7 @@ I'm a final-year **Computer Science Engineering student at Polytech Lyon**, focu
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Supervised Learning — Credit Scoring</h3>
+      <h3><a href="https://github.com/AbderrahimBenMoha/Classification-supervisee_Credit-Scoring.git">Supervised Learning — Credit Scoring</a></h3>
       <p>Credit-scoring classification workflow covering heterogeneous data preprocessing, missing-value imputation, One-Hot encoding, normalization, feature selection and model evaluation. Classifiers are compared and tuned with GridSearchCV.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
